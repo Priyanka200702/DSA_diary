@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Priyanka200702/DSA_diary/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Priyanka200702/DSA_diary/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0136-single-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/Priyanka200702/DSA_diary/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
 ## Hash Table
@@ -34,5 +35,6 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
