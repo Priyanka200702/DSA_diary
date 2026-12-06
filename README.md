@@ -10,6 +10,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanka200702/DSA_diary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/Priyanka200702/DSA_diary/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
+| [0724-find-pivot-index](https://github.com/Priyanka200702/DSA_diary/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,4 +41,8 @@
 | ------- |
 | [0136-single-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Priyanka200702/DSA_diary/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
