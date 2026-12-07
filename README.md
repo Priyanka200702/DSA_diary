@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Priyanka200702/DSA_diary/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanka200702/DSA_diary/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Priyanka200702/DSA_diary/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Priyanka200702/DSA_diary/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
 | [0724-find-pivot-index](https://github.com/Priyanka200702/DSA_diary/tree/master/0724-find-pivot-index) |
@@ -15,11 +16,13 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanka200702/DSA_diary/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Priyanka200702/DSA_diary/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Priyanka200702/DSA_diary/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Priyanka200702/DSA_diary/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Priyanka200702/DSA_diary/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Priyanka200702/DSA_diary/tree/master/0268-missing-number) |
 ## Two Pointers
@@ -49,4 +52,16 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Priyanka200702/DSA_diary/tree/master/0175-combine-two-tables) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Priyanka200702/DSA_diary/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Priyanka200702/DSA_diary/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Priyanka200702/DSA_diary/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
